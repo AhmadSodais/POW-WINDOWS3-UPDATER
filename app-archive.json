@@ -1,5 +1,21 @@
 {
   "appName": "Hadid",
   "description": "Hadid Windows desktop in-app updates...",
-  "items": []
+  "items": [
+    {
+      "version": "1.0.0",
+      "fullVersion": "1.0.0+23",
+      "shortVersion": 23,
+      "changes": [
+        {
+          "type": "feat",
+          "message": "نسخه جدید"
+        }
+      ],
+      "date": "2026-12-05",
+      "mandatory": false,
+      "url": "https://raw.githubusercontent.com/AhmadSodais/POW-WINDOWS3-UPDATER/main/releases/1.0.0+23-windows",
+      "platform": "windows"
+    }
+  ]
 }

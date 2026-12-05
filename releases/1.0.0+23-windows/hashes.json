@@ -1,0 +1,527 @@
+[
+  {
+    "path": "Hadid.exe",
+    "calculatedHash": "SAGcqicM2IkEV0fkQcnimu8An6A1NfREYDpydof2lS3qlY+f8DoN9fQjt538yE84vzibyOOKvkSSBo7Iryp95A==",
+    "length": 143872
+  },
+  {
+    "path": "connectivity_plus_plugin.dll",
+    "calculatedHash": "V/yZOBRKdL08KSeFbGh2+7hegR9Scs700xiAItIEKy+5GmBOwHx3KtrnFH2Mc9ZlngPLZWbnW6t/awV8zfCc5g==",
+    "length": 101888
+  },
+  {
+    "path": "dartjni.dll",
+    "calculatedHash": "TDA6UNR09Pn7LEqz3TFXFZJXt8B6YBiVWCQpY23L3M93O+1L4jiUXLITVxh+13gc0Mb6xsiCX376H77uFKo5mg==",
+    "length": 58368
+  },
+  {
+    "path": "data/app.so",
+    "calculatedHash": "jVk816DwrsDqAAD7YJ+Z03NEwpSAQqmmaaBXn+BuGGVEMjYwLbqNj38LXQpqLMRTLXo0Sx3lPWHW3L8t8jLamA==",
+    "length": 15565712
+  },
+  {
+    "path": "data/flutter_assets/AssetManifest.bin",
+    "calculatedHash": "6Lg6R72Pf/DPfWM9c7dfhi6KkPEbkc0A0hblN4OGDwFnyH/LU3miYN4gA0ZLGBWYYRJhMRgIVDSzKOzZl4w8Pw==",
+    "length": 6316
+  },
+  {
+    "path": "data/flutter_assets/FontManifest.json",
+    "calculatedHash": "EfdnXihIfwBhu2kV0ckc/RpqJMeHajOiq28WEha6u8r7+6bHAnqWHNxTM5phtSBOPGz+CpajBiAHfV+6JsGESQ==",
+    "length": 1126
+  },
+  {
+    "path": "data/flutter_assets/NOTICES.Z",
+    "calculatedHash": "ThdNDAGRX9oDR19YvVhDkWXIVQ3Yu4OP+LkvP2ydW3fSoT9e3nM8Qvth/z/n7fkMuNYjq22GM3vLlLPEzM3dOQ==",
+    "length": 112723
+  },
+  {
+    "path": "data/flutter_assets/NativeAssetsManifest.json",
+    "calculatedHash": "L9xPKd27OYYvcZ2VwFDtteIdVwtU49/20tPYuuUIILqFzaDAGBo2TOhJHvPs31SuzeJSw14Pf+qK5B4bn6BDvQ==",
+    "length": 131
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/Inter-VariableFont_opsz,wght.ttf",
+    "calculatedHash": "Mtmu57ZRiKql9akH2vhkeRNDWYIyv5MigwkaVItalSFmOAru/JgrJf7XurjKBmWJAVnWRh70a6yFaR+Ft1/QUw==",
+    "length": 874708
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/Vazirmatn-Black.ttf",
+    "calculatedHash": "AFnwrwJ/SXYif4YQt7BSFfKXujDba9nwCvy6oPX+e98IUO+MbhRKCM1zXIT3+rj89WTVs5oQAKzyp5WQ2EESWQ==",
+    "length": 123376
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/Vazirmatn-Bold.ttf",
+    "calculatedHash": "HeTw9j1LA/CBYHJzcimZ4UHFgrwoATNAwFROKIn3d89QMqPQjXxnxIU9sZkad/5WVSJDOFxy0ieAm57GkVaCGA==",
+    "length": 123036
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/Vazirmatn-Light.ttf",
+    "calculatedHash": "QaU/smT8UgxMKrrhDUL1p+/vutqMhsmbyeEK2/9i08NuIfHrZWNjmGloc2kUctjMjDDgdNvpPF8rJlemmWPJsQ==",
+    "length": 122920
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/Vazirmatn-Medium.ttf",
+    "calculatedHash": "coSnhgyHqncWQMgpiOpQS37O0kppRbod6hxV/HZwsQkiEZ7s6+eUavLpZoTJXLmMzBI4N0Wmbc3KCndh5xZJ0w==",
+    "length": 122656
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/Vazirmatn-Regular.ttf",
+    "calculatedHash": "I8dFVonOd4poPmNdxFqtaik+lIXfKQc6Jwaw0Gzzr1jVOp48Oh/Uy5znE1v8WazIPXu2qMhKgIfaKFvtQ4nCbg==",
+    "length": 122752
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/VazirmatnFaNum-Black.ttf",
+    "calculatedHash": "plSHdM36AQb+Cvss2B1Jqtr0n0kFt9F7WTf/Neh2kCRmh8Oy/WAXNw4aDQlC1xPft4qHlpHaoCxFx0xPGN3Fng==",
+    "length": 123424
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/VazirmatnFaNum-Bold.ttf",
+    "calculatedHash": "q0tIiDwlF7x8n1f1QzJ3T1+RR13GUELZ9AjfEmD01i3yqSgvgyaDyhUxTiZOo4AoFvC7tDiDBx81iZX5XPXVng==",
+    "length": 123080
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/VazirmatnFaNum-Light.ttf",
+    "calculatedHash": "N1QXFsiMC0dZ63ASg9IDy37oJjwNjyMpjtS9rtZ7VVJkFIntAIf3Dp5RM9EH+FWIcFT+3+hiqeAHHgcQ2HUBsw==",
+    "length": 122968
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/VazirmatnFaNum-Medium.ttf",
+    "calculatedHash": "wmPJDsDDF/cti7TVF8TFJm1DPvYIxujOeJnd6vYDfQmWi5J+mEr32DZFHHZFFKJT1BgnuOvxhKvpXMCqMBcnEg==",
+    "length": 122704
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/VazirmatnFaNum-Regular.ttf",
+    "calculatedHash": "nWmH/qfik73JitBNFtzvf72cd+IwcNm1xWVMRAiDug+IwDLYkpgfCix+aUe5QzmZOyDQl6HbD6e6MsJL8YZzlg==",
+    "length": 122796
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakh-Light.ttf",
+    "calculatedHash": "oCG2XVxDBL3oIRMpiSP08q88vz/H2g6Sp04HKP02LdQ+R83ok76MDvTohlq2meMF43d6WSRoGnC2nfBhEu3ImQ==",
+    "length": 120356
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakh-Regular.ttf",
+    "calculatedHash": "S847+D3eOrhqULCUis/PfNfV9x3wJPYoxmj4ZAL7Qz6ZH69REBwysvvnFxNeqtwTdysedYgNxq1i0DmLb/iMuA==",
+    "length": 121364
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakh-SemiBold.ttf",
+    "calculatedHash": "naQk90j/w86H4NnZbiqeYcwQ32Iz45lCAXNok65O6KstESZWntJc82c9WPrZgHCAeV0W1fvVORlNClbVBoBamg==",
+    "length": 121280
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakhFaNum-Black.ttf",
+    "calculatedHash": "/D4Xn6aI+lwX8H7d4G1MWGdRetOHojHsd7CAoS4V/qElSXobi6tWgS48cJkEGKWVbfgT6fGHWdjmk8kJLTLWzg==",
+    "length": 77996
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakhFaNum-Bold.ttf",
+    "calculatedHash": "Ynb1+4qTKG0jxQMmrHWTW01V1rrxc9UTkN4Y08HlTpSqjJ6hOUh1Fjc20v038rjwikfWrx+cp46twkZMRdOM2w==",
+    "length": 77012
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakhFaNum-ExtraBlack.ttf",
+    "calculatedHash": "bpRqXAGlgShHcfKiWVdlFixzNvjturwtE3mBIkv+fp8pWNUDFjgoK9Ow2WT4mEMr4zg6iHdIkrZgPp+i5gPeug==",
+    "length": 79128
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakhFaNum-ExtraBold.ttf",
+    "calculatedHash": "FJ3YG7qF8aY5ovuPB+dJCHyUYyHgXcOA0ZKAMqJmBGt7mlCmOPHB9Y2WcaS9EsV7aTFvOBggqXcVI0hbYOx9lQ==",
+    "length": 77456
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakhFaNum-Light.ttf",
+    "calculatedHash": "p6ecILygEZrysX2CazWyZNRysFyHvf6w2/ew1w6FEi4GNnLxvvLmdaDCxxsWOaug7d95Zj777hZCQusNk6J0OA==",
+    "length": 76008
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakhFaNum-Regular.ttf",
+    "calculatedHash": "eu5mBmqFJiLujbc1FgpmJJZVJruS5jWvmSoaFchce3RuMpHxnvfa08X4qwadMBkdNcBDyta9CTW/h/0l7/EV2w==",
+    "length": 76808
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakhFaNum-SemiBold.ttf",
+    "calculatedHash": "hAlCLif+syz0DAkAmUbAyvLkt3zrYn0bfhucttZgGk5VL0sL5XuvrPVri9zMuBi+IpsIR9UbKSO+WyVvvfw0Gw==",
+    "length": 76848
+  },
+  {
+    "path": "data/flutter_assets/assets/fonts/YekanBakhFaNum-Thin.ttf",
+    "calculatedHash": "Kui9XHqKvetD1zlu4YWezp9EEO10AN2iAwIew9miRelNWKJwuxI3WZgCZNDi5rIhYEg1jz47WFBhLzk3Il6kWA==",
+    "length": 75652
+  },
+  {
+    "path": "data/flutter_assets/assets/images/Invoice.svg",
+    "calculatedHash": "wwWzwD9wKf5R30fuxAb9/hrfT27JOg/ZSkE6pN/4uLOdklqWKPHThhbwFdxVNJ+CwwNlEvuslTdApiEOje7G+A==",
+    "length": 1209
+  },
+  {
+    "path": "data/flutter_assets/assets/images/Invoice_filled.svg",
+    "calculatedHash": "1RNfcp6Yt/nh2YV2fVh2OYUvULv3HJgzK6U/sEk0eSO3Oq9UYqm2COj1Im/M3Eq88n08wymF/CaNILKpaU7nDQ==",
+    "length": 1137
+  },
+  {
+    "path": "data/flutter_assets/assets/images/about.svg",
+    "calculatedHash": "H/BCOidBNYbUK9fbv9nPMfyNrtyv+S9Azi5pMqkR4iWsrJLhGZoeUWZddgwSimLkYRQ+DILPsXrmry01Km0+vw==",
+    "length": 509
+  },
+  {
+    "path": "data/flutter_assets/assets/images/address.svg",
+    "calculatedHash": "YBumwFnNWrJTdqIxK8YkoMREPHSfx165MX0Xlb5tC4+ID3pox7EqFIa98Ngbg3eVwexJvTGIH9p7/+5Hu1FEZw==",
+    "length": 1265
+  },
+  {
+    "path": "data/flutter_assets/assets/images/alert_filled.svg",
+    "calculatedHash": "W8XWPuu8wj7DMwZBImmq7FtjJmPvOLif1oqDmYpyg4Ibs2QjEZQYHgaUOr/zsX630pItkNjlXk/BB1Yh3Rj14g==",
+    "length": 1129
+  },
+  {
+    "path": "data/flutter_assets/assets/images/analytics.svg",
+    "calculatedHash": "WJpaKhHTPIM7rPR74ynl7QVVPhLmuVOb6mjkY9AKpuvvyf5fbgOvG7y8wlCHULVPqYfgynpu5qH1lzx0Npi6FQ==",
+    "length": 1168
+  },
+  {
+    "path": "data/flutter_assets/assets/images/analytics_filled.svg",
+    "calculatedHash": "B6ndfFE4HAkI6r73i/KOiiw4BXEeh8xH8O8XLB2b2+a51DmN86UxFCYl75bzVhcr+dzh96OYTYpCHCI+j2/KOw==",
+    "length": 915
+  },
+  {
+    "path": "data/flutter_assets/assets/images/app_icon.png",
+    "calculatedHash": "a6ZP8KLf8j0Pb6U8SnsDqTMCZGp4cV0tuFVVU3xa7oM2caTvpq+5mxdP6Xzi3wNwg+8JsRompH8yPlXQ5qYwzg==",
+    "length": 704392
+  },
+  {
+    "path": "data/flutter_assets/assets/images/currencies.svg",
+    "calculatedHash": "owYglRc4tosOyZGxmcEcI9YDPYv0MlIZEiBVou/8wUTwo5Ff5RRYsbNNRJrraDMWY4nOunL4VEagotkO5TfgVA==",
+    "length": 13119
+  },
+  {
+    "path": "data/flutter_assets/assets/images/currencies_filled.svg",
+    "calculatedHash": "9aRCsIEorH2Ywuc/RddY+MNtLdi7XitWNDmzAnxRrUQ7euGfr9uME+4jOfvFcAHaLGTSj/65wR49VDTSYIeBmA==",
+    "length": 2551
+  },
+  {
+    "path": "data/flutter_assets/assets/images/customer.svg",
+    "calculatedHash": "0giXefN64KZDQZ43BDo19MGrl2dRbmTB0877xatiJti/+dtFs6GYzjGDRpEVIRy9EVV6u0HpC0RjU2ouEqFGUg==",
+    "length": 3861
+  },
+  {
+    "path": "data/flutter_assets/assets/images/customer_filled.svg",
+    "calculatedHash": "bUmhsKXN8+PYvgAhPHJlovbub4eEUL8ucGqe6KrdxaTtExBS0X13q+8xFn8t6eL605lDSPiaDALh75Trhdfqhg==",
+    "length": 1965
+  },
+  {
+    "path": "data/flutter_assets/assets/images/cutter.svg",
+    "calculatedHash": "dOYRTnNt/QGJCwb4Ya2SDipKy8XEpqEvOWSyd+U2K2dWTSP3Zwj3O+a90ua3O/CpkhIRlEHxJHVw3nD5B4IaZw==",
+    "length": 1783
+  },
+  {
+    "path": "data/flutter_assets/assets/images/cutter_filled.svg",
+    "calculatedHash": "ENy4Z+4lRYadtW1UIixQmKPAEXjGdFBKxeUQeL+UeVLvb0cCWU8uwI24V3tUCsOPnR148b/uOpbAACg9KI5UVQ==",
+    "length": 1022
+  },
+  {
+    "path": "data/flutter_assets/assets/images/date.svg",
+    "calculatedHash": "R2SuHpiLTwVfZA+y04egITQp3dq2WlOixE+WnavrOpWEIwSpAB7QyMQO8VpcJdcwXzBvTe5JDVmAP9bI7k1CTg==",
+    "length": 1936
+  },
+  {
+    "path": "data/flutter_assets/assets/images/delete.svg",
+    "calculatedHash": "/JptgV+k/Hbtp4Tz0CcqeepIAWRMTl+L+DbVkN+hVk5hyQWt/F2StjoLbPthtQonNJEtLZ6armZFqH+67DzkMg==",
+    "length": 1070
+  },
+  {
+    "path": "data/flutter_assets/assets/images/edit.svg",
+    "calculatedHash": "Jq9svbydLgI25ogxbHi0GVJSlddvXolZ0Z48eHgkgFfOA1upTllSXbufD47pctzPFb5GhFhJen4RRUH9efEQ8g==",
+    "length": 745
+  },
+  {
+    "path": "data/flutter_assets/assets/images/email.svg",
+    "calculatedHash": "1E1VSkxcpzGS5odPX/hyuqyy9NJiHeUPhe0OZ7ZNvXGtbTK/m7O7zDzqyjSWhSxdjjID5Ur+4p2rNFAXR3S1bw==",
+    "length": 1130
+  },
+  {
+    "path": "data/flutter_assets/assets/images/expenses.svg",
+    "calculatedHash": "yPfZn3Gd8d7lUwGJxFk7xoYCJ6UjrONdfv46Y4x13pzJe3KSvyWmxyGVWFJVIZyDcOk+B3l3Q3wYX3ZjlFu4SQ==",
+    "length": 1845
+  },
+  {
+    "path": "data/flutter_assets/assets/images/expenses_filled.svg",
+    "calculatedHash": "MEcN8nh7rUOeUBeP5sjdOqGqoTsACZGd9fCtQCQdRizQNfEX/TDxH49eiIthdny9CYGqOqPep9b3dJeLHuFbqA==",
+    "length": 959
+  },
+  {
+    "path": "data/flutter_assets/assets/images/general.svg",
+    "calculatedHash": "h0+s0QaPxCBrNt4KrbF/21tacbJZOI+NMdpdctomSdMxQ5f5+WN/DIcvtnJBS6bzWZaRsKx8NWj6lk/TXHdPEA==",
+    "length": 8491
+  },
+  {
+    "path": "data/flutter_assets/assets/images/general_filled.svg",
+    "calculatedHash": "A4ImVIh1NDl2Ql/lbMjml8ovGJaDU/RU279nurtppa0CTzEbl8ApSL0ef9GsDlmvZfuODk4RguOufslAFAF1ag==",
+    "length": 2677
+  },
+  {
+    "path": "data/flutter_assets/assets/images/hadid_logo.jpg",
+    "calculatedHash": "TjdNuP7UzczC6Sh72RDXRXd5D4zuQoYmuxr3ryteUB2R7t1+JtSyYKa+Y9kSTS1ex1oTSFAVi2S0CxJ9i0oTbw==",
+    "length": 19309
+  },
+  {
+    "path": "data/flutter_assets/assets/images/home.svg",
+    "calculatedHash": "dMwHzrGf3VbP1Je2kFDqcYcLtZkuj0BEfWpjbcjqrl6MkA6uEACGTwy++APSIVscOwTXoYkhdUoMgei0fMvEJg==",
+    "length": 1859
+  },
+  {
+    "path": "data/flutter_assets/assets/images/home_filled.svg",
+    "calculatedHash": "3D8VDNqu8wELsIYxYuEL+jjZQemyDLl2m8FuRzDPvRNvc2G0wOtgiDc5xN7spxIMfbjK6WRDmS/8/Ob+YilsJg==",
+    "length": 279
+  },
+  {
+    "path": "data/flutter_assets/assets/images/inventory.svg",
+    "calculatedHash": "M96mC6NG2SR5BUsV6tbhXB/xys2KVxXvQyxMVLIK3C4Csq0yIK1P7DulW3AJjC/8D6sjw21mbtzm9Vu21duVeQ==",
+    "length": 1040
+  },
+  {
+    "path": "data/flutter_assets/assets/images/inventory_filled.svg",
+    "calculatedHash": "lUYwePkc0EnYumgwmsrOLgYJ7rlsijsZSLXafgNuH5lKIQQFCjXg/YL+wJGd2tkUBrVuL3COscihFBPod0+c5w==",
+    "length": 625
+  },
+  {
+    "path": "data/flutter_assets/assets/images/language.svg",
+    "calculatedHash": "Nu4t7mouWFy4Vs25+77k1xlHuaATqUpVRUzytEszmxSaLvqJWNBMtRvG2ZF+7qDmiPxnmN9rakMgvirvbpO5/A==",
+    "length": 2347
+  },
+  {
+    "path": "data/flutter_assets/assets/images/language_filled.svg",
+    "calculatedHash": "OX33pfTGvEvzarDnwHJCqPCgZ+50+jeWob6G7c6Au/gRCKDKRg0Bub8mdOAXCu4P2RMkob0maKrP8G/+rOl0mA==",
+    "length": 2305
+  },
+  {
+    "path": "data/flutter_assets/assets/images/logo_dark.png",
+    "calculatedHash": "9zyVGv/zS8rP9IeW4hILBWXWLjWX5hvrf6FLI75wGJrri39Dhk3ktwMw3jWHdiwqPcc4Qc9a2ufg9EVPjBXXMw==",
+    "length": 1007259
+  },
+  {
+    "path": "data/flutter_assets/assets/images/logo_hadid.png",
+    "calculatedHash": "o4yoZYCbfbkeSntKyEVwAPWPvBTuAHzNYMw0DSfUkHYHooh8zMkyMR1DduU2w6w743QPtZtasU7Rg4yMslAc5g==",
+    "length": 927366
+  },
+  {
+    "path": "data/flutter_assets/assets/images/logo_light.png",
+    "calculatedHash": "kwwQwLq34SJZguO7AytBCT+tl2oK6wvCsEcYC6g0XRQK9UV/js3+Zfh1vU8oRF6kEEM1WRRh5aTR28bxOEB42Q==",
+    "length": 974954
+  },
+  {
+    "path": "data/flutter_assets/assets/images/message.svg",
+    "calculatedHash": "oR5++cUPB18HTYYV5b43VDoIACZmvrEJb16hX+7qy2FjLHiqyWopHlVP0GwFOPY9YJtul0qusNfNrafdoRqYMg==",
+    "length": 348
+  },
+  {
+    "path": "data/flutter_assets/assets/images/message_filled.svg",
+    "calculatedHash": "0FffTugy+3q5QqZPdXRRwRLFs7V2otYk07Slotbg2xCIFhjMApe4AxLUQZVy4INqPgJ3NiTQnWTdTmdK1CywJA==",
+    "length": 2319
+  },
+  {
+    "path": "data/flutter_assets/assets/images/notifications.svg",
+    "calculatedHash": "q+i96Cs9zBxzM2FUCnD1un8uW0UHKZSmxA4Yk7l+rGx2HKMSG2EqKwtM4exR2HFowg0qeLgk1/FxN73G3j3ySA==",
+    "length": 1183
+  },
+  {
+    "path": "data/flutter_assets/assets/images/notifications_filled.svg",
+    "calculatedHash": "FTOHjwIH7aCfXwQCLuiCdO/w64GrZTPU+gmTN0jrSoPhVi4RCk3NITVcK1DGmynPiNJAQCZGwYqHJjVCRnbJNg==",
+    "length": 543
+  },
+  {
+    "path": "data/flutter_assets/assets/images/order.svg",
+    "calculatedHash": "CI/RNtIJVAKgXRvZ6NuQRs73i7oKMefPXyE7Usm4jW1Sc+Szsnef1XXFQQV6pGkVL69CwejWQjlCxBHzo+bgRg==",
+    "length": 1311
+  },
+  {
+    "path": "data/flutter_assets/assets/images/orders_filled.svg",
+    "calculatedHash": "Fc0ogVvffgOmxSjqg2z2SNFhSP0V1CamphadL9rlMzUaYTqsxylyMYq+VlWuc7LA4oOZG+3ayUk1Tvo9tCN2pA==",
+    "length": 666
+  },
+  {
+    "path": "data/flutter_assets/assets/images/permission.svg",
+    "calculatedHash": "8Wb5zgyNbkz2TZklK7LQ1GmJe9HsHeQaBNsmWSL8Y8ICHqiM/35+nLT8ydAAO+2J4bLxFbctvrGGEobNA7z3fg==",
+    "length": 6977
+  },
+  {
+    "path": "data/flutter_assets/assets/images/permissions_filled.svg",
+    "calculatedHash": "8UemqUUa/AgGcM7fHxqBTyS9Q5Jji5a67acGaxkl9lLCF4IN1J1UREdj93IblkisybNHuJH3vJ1P1cdrXwgx8g==",
+    "length": 3472
+  },
+  {
+    "path": "data/flutter_assets/assets/images/phone.svg",
+    "calculatedHash": "Ida+GxysncUIV+D2AboY03TJ0JaACM/0rcrGaSJ0hH2hSyuHIi4lByn4lZfG6Q/XS9V9bGn4g+0M4tARKfJEsg==",
+    "length": 2438
+  },
+  {
+    "path": "data/flutter_assets/assets/images/plus.svg",
+    "calculatedHash": "FOXf63BH/skjBtKeOz2R7fud0kZMf8DUyG72TuS9+i7a9gSiQ5AC8altooDLF5HuRAx+C5+V6n7vMCgaVpoMfA==",
+    "length": 372
+  },
+  {
+    "path": "data/flutter_assets/assets/images/product.svg",
+    "calculatedHash": "d5AjGmS7PsnV+Z0Ap+Yq+/7ID5/IpfLO5gk+GhcjFmfSP+yJWN07s50WA0r5UNzArPZLPVYnlw5qAEoxPCqdhw==",
+    "length": 1523
+  },
+  {
+    "path": "data/flutter_assets/assets/images/product_filled.svg",
+    "calculatedHash": "3fhZCKTHcPDhlSDO4aoVuIeaI7ntxqUlkTo1XdmL0JrxRgsHHxfRbq5YOLUD/SXue1VD6BlCV4W8hlb5Xhu0Nw==",
+    "length": 1453
+  },
+  {
+    "path": "data/flutter_assets/assets/images/reports.svg",
+    "calculatedHash": "lYruBB5knFsxjmqGycuycZu7gXt8cYX6f/sskb0K6gh/I3i+Lr+EIUbYZ/Bg7Q/8lX9zaWW11EGr9NpNVV21qQ==",
+    "length": 1937
+  },
+  {
+    "path": "data/flutter_assets/assets/images/reports_filled.svg",
+    "calculatedHash": "HWImNizo4FDrXjf/+q0J0XnFriMOeOza7Jv1GuxaZAPhLmGnCVQXvlvpePBNyPa1i8+xTQmpc+Gqz0ChT9clhw==",
+    "length": 1857
+  },
+  {
+    "path": "data/flutter_assets/assets/images/reviews.svg",
+    "calculatedHash": "yh6c1zTXKEimppJOfVXwvxWs56d7jYK6zcT+mgf71US0i6vPNjAHcH9g0A9C+t9Ckp/4mNAoQON1sXGklEtSGg==",
+    "length": 2042
+  },
+  {
+    "path": "data/flutter_assets/assets/images/reviews_filled.svg",
+    "calculatedHash": "Ecu2dhGxFq9EXlzwQAvf64KgGnyptEy35tIPJWrEEbnrcJ2H26GYY7jKxx5jl7SWTSN9nCiVj6i4sy2MfSJBPA==",
+    "length": 902
+  },
+  {
+    "path": "data/flutter_assets/assets/images/sales.svg",
+    "calculatedHash": "x9Go6jDKSrsNNL1IRLGv5AoSyVAlGpzuX7lF5vdgXSsA0e4diKIeabSQtCUi0UswRkMQ/C5Qn+hhfRbsDkN9mw==",
+    "length": 3224
+  },
+  {
+    "path": "data/flutter_assets/assets/images/sales_filled.svg",
+    "calculatedHash": "0iQIFvQthvvnPuq+lmmMlfFe59ZFtuM7HWeqpWlEtRcC6CEppTnE+y6LXkGewSY935OUWeDynEo+RCoZ49C5DQ==",
+    "length": 2824
+  },
+  {
+    "path": "data/flutter_assets/assets/images/save.svg",
+    "calculatedHash": "RHHDUnfJOLirWhajO4ZBhOpqT0qPXAPHBqEZ1voyctat/0Qg/IXBGnaTVFCCxoCDuLfdMwvG5g0eQQ3zEmey7g==",
+    "length": 477
+  },
+  {
+    "path": "data/flutter_assets/assets/images/setting.svg",
+    "calculatedHash": "5ggyyy4t4y/oOPbMzWE3AsMG5xplzy/jrFIug46IX1xIsQRE6f/55VypDgg7mRyXakLBu/Rzx5VPP0E6UlwKbw==",
+    "length": 1402
+  },
+  {
+    "path": "data/flutter_assets/assets/images/setting_filled.svg",
+    "calculatedHash": "tHbEpBKjUpZtOWdKl2gokyt86bjQpksYq/zdpknkCrM/GDybF7JapJjbhaenMEU8Cwvq3QNgF6APgk4SR6p66A==",
+    "length": 904
+  },
+  {
+    "path": "data/flutter_assets/assets/images/suppliers.svg",
+    "calculatedHash": "gYMO36XMKsripl8kf7q3FA05pMJx0CMqfce1zBMJTIg9k7F9YNIVGwL2BCHn5bsMTBCEkd++9WKRVnFz6n6naQ==",
+    "length": 3796
+  },
+  {
+    "path": "data/flutter_assets/assets/images/suppliers_filled.svg",
+    "calculatedHash": "OYMa2gjQYfLXo8iUh6RKJak+wkjgqWJBcKO1JHgNLyy9RRXCStAfA4BKFrLttG89OlxaLKWBhcBzs8fQ5biapg==",
+    "length": 2175
+  },
+  {
+    "path": "data/flutter_assets/assets/images/theme.svg",
+    "calculatedHash": "gCZ9Ksqnf7wbI4ByDzjF6LmCRAimRgZS2R2wQXZaBaS/TyvJSc+HaE/TXmGJ/EIh6vXjybQdNosRoWxSQq5NOA==",
+    "length": 515
+  },
+  {
+    "path": "data/flutter_assets/assets/images/users.svg",
+    "calculatedHash": "lQgjKbil1NwAS/Xh77FH3Qs6V+Gv/hBsbfQwx958GrbUMoyGRh1LcY83ayzg1sjPUqqNaowkx/JNwVW9HfVf4w==",
+    "length": 2542
+  },
+  {
+    "path": "data/flutter_assets/assets/images/users_filled.svg",
+    "calculatedHash": "fYwOXiP+XhgR+9X0n/wJlAWhTWXFPQB3AYunVh4LUpLq87UM5ECQ/jMY0NLW9vvrqNX+9xjgjNMh7QPxIxkobQ==",
+    "length": 2154
+  },
+  {
+    "path": "data/flutter_assets/assets/lang/en.json",
+    "calculatedHash": "ripWSAVoeeL3oe9W/qkJW7DhQKLed71+DAKLd/n0/vMJUXMBScnoI4IZeLXBCRMCoby+/OyaMgyNTn+5uTM5Bw==",
+    "length": 119178
+  },
+  {
+    "path": "data/flutter_assets/assets/lang/fa.json",
+    "calculatedHash": "y9M7RtvGV/lNyFP7Cn80LloJZlnTZuedHk5nE14vpDwGkSHCuOu2ahrU3HE3M3yLMRk18vVT4I2A5+8qspLhvQ==",
+    "length": 167496
+  },
+  {
+    "path": "data/flutter_assets/assets/lang/ps.json",
+    "calculatedHash": "Ar8qVbwEtIIqtQrk5qF5WtqyGVVfjorwt7YNmdlX47f7RMsQNZeNvJQcacdC3o0/xdPDWnuEizRfW4ZfOgPRhg==",
+    "length": 153363
+  },
+  {
+    "path": "data/flutter_assets/fonts/MaterialIcons-Regular.otf",
+    "calculatedHash": "m8DfSD0rNhUipfYHLxIyFb3gojQL1KYObKtsR96NjtPvtfpJhUzD79VUEFYx3vjtWjOGfWsjd/6H68hGuYCn8w==",
+    "length": 1645184
+  },
+  {
+    "path": "data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
+    "calculatedHash": "ZvywIZ/gc9kSYgNomYFRJHqWq0xTTEl77b/xa8CDEQID/AQW+LzH6Z5VU6rwMGAdtX0wGUA4SHa8+hDZPp+aPQ==",
+    "length": 257628
+  },
+  {
+    "path": "data/flutter_assets/shaders/ink_sparkle.frag",
+    "calculatedHash": "91VIeHpmSQilfDaBqv9l1onq1dzwdEwBw77EIZyzqCdWQSJBru4fnC3ZcLiShzniPwyaMH1ACBwqCgn3qOQXeA==",
+    "length": 21856
+  },
+  {
+    "path": "data/flutter_assets/shaders/stretch_effect.frag",
+    "calculatedHash": "YxxyywHr+iYGoXUluIUrJvOpnp6ARBH0QeWQLHsj9b7t1QmkUJG43ZHmsZ/Wip+dJa6iTvRQyLe6Nzh2zRlvyg==",
+    "length": 17624
+  },
+  {
+    "path": "data/icudtl.dat",
+    "calculatedHash": "J1d+LsWrROxtsLPDkNs3rCOmSBZbuofXIyNLcQeuSVFNbblj0bDWZivepJ57U29APYFsTjCk0QUTMSwMJHqRoQ==",
+    "length": 862304
+  },
+  {
+    "path": "desktop_updater_plugin.dll",
+    "calculatedHash": "YjjUfgU3MCXXhICOA0R2QYoepntu/PqT/gcRtAScY1aqUA+bApF6URyMuM1BOHSSyTxMWsl7Lz/h2aljUnr3DA==",
+    "length": 139264
+  },
+  {
+    "path": "flutter_secure_storage_windows_plugin.dll",
+    "calculatedHash": "5oddhT6jKD/eDxU7A3qagn0EZmlkhkQ6ND6wpyQ6IJ5KtUqxmGdWNi1EssY0RBMOv2nxNqj6wJgVGhmrNKZCpA==",
+    "length": 158720
+  },
+  {
+    "path": "flutter_windows.dll",
+    "calculatedHash": "/yHskNjWKnJqeeUKwinT3VwhOeM0x4RMnTacRnqhYbIdhX1cY7NbXSTUu/pDsoAwFSMp4FCNIPigHLaaCNoXuw==",
+    "length": 21284352
+  },
+  {
+    "path": "pdfium.dll",
+    "calculatedHash": "QwrawpMGsxoAkh/mW2iz0kRvZzOwtr+5eI8d+0dKjZIdtDREvBQPTPGhH3H5l5Ph7/kpaXpGyhompT+1hisT6A==",
+    "length": 4749824
+  },
+  {
+    "path": "pos_general.exe",
+    "calculatedHash": "Q9Ltm7f0D8NZDIJ9PHA2kNyC0DjRuAJyruUxJyLEUAlRBUkKhNdNNE3cIjnbfKue6qmSn4sMaUIXPB3YSzGvbw==",
+    "length": 144896
+  },
+  {
+    "path": "printing_plugin.dll",
+    "calculatedHash": "rWJyTPwBK21uWZXJvFFJxl62X8JEz1I1uWf4spdwEXu0ArLvKHZJ7It1TTjZNsje/aF1uU9yCpHOZfYGr7RxWA==",
+    "length": 138240
+  },
+  {
+    "path": "share_plus_plugin.dll",
+    "calculatedHash": "meOYWEzLXa1STjh0sOtfmHny9UDd2utUFmINaywCsE+hY5YcPnVtu8+4XPp2H/A7tcztjet8+LtzMV3vf9BFmw==",
+    "length": 133120
+  },
+  {
+    "path": "sqlite3.dll",
+    "calculatedHash": "Q69yPTZ6PGmaDFJYFSkRMOHSrkPc3fJyvtyvgENK63eK5WgKbmci/vtjlQDnm7MqrWA8y2rYNFp6HG3m0yrnkw==",
+    "length": 1709056
+  },
+  {
+    "path": "url_launcher_windows_plugin.dll",
+    "calculatedHash": "eoOLuthpZgZV8/J8imlxfvATGx9KB0vMRKL9lPkgBW3ND8MK+rLV1TnachUCVLFUvWjQ9LrJ9qWnsbEpFE1Org==",
+    "length": 98304
+  }
+]

@@ -1,3 +1,19 @@
 {
-  "releases": {}
+  "releases": {
+    "1.0.0+23": {
+      "title": "نسخه جدید",
+      "notes": "",
+      "version": "1.0.0",
+      "build": 23,
+      "isRollback": false,
+      "sourceBuild": null,
+      "changes": [
+        {
+          "type": "feat",
+          "message": "نسخه جدید"
+        }
+      ],
+      "updatedAt": "2026-12-05T21:03:01.297799"
+    }
+  }
 }

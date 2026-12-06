@@ -4,6 +4,21 @@
   "items": [
     {
       "version": "1.0.0",
+      "fullVersion": "1.0.0+26",
+      "shortVersion": 26,
+      "changes": [
+        {
+          "type": "feat",
+          "message": "test"
+        }
+      ],
+      "date": "2026-12-06",
+      "mandatory": false,
+      "url": "https://raw.githubusercontent.com/AhmadSodais/POW-WINDOWS3-UPDATER/main/releases/1.0.0+26-windows",
+      "platform": "windows"
+    },
+    {
+      "version": "1.0.0",
       "fullVersion": "1.0.0+23",
       "shortVersion": 23,
       "changes": [
